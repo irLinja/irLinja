@@ -17,5 +17,5 @@
 
 **Anthropic**
 
-<a href="https://www.credly.com/badges/bb686758-a6f1-4692-8db2-b98586a1e139/public_url"><img height="90" width="90" src="https://images.credly.com/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/blob" alt="Claude Certified Associate - Foundations"/></a>
+<a href="https://www.credly.com/badges/2c59fda2-f533-47fb-ad9c-d85c9efbfcca/public_url"><img height="90" width="90" src="https://images.credly.com/images/d8bc1ecf-6369-4bf9-8920-84169b35d918/blob" alt="Claude Partner Badge - Claude Code"/></a> <a href="https://www.credly.com/badges/bb686758-a6f1-4692-8db2-b98586a1e139/public_url"><img height="90" width="90" src="https://images.credly.com/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/blob" alt="Claude Certified Associate - Foundations"/></a>
 <!-- CREDLY_BADGES_END -->
